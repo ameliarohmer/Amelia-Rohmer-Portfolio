@@ -873,4 +873,18 @@ button:focus-visible {
         animation: none !important;
     }
 }
+.goalify-art {
+    background-color: #F9EBED;
+    padding: 15px;
+}
 
+.goalify-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .goalify-art img {
+    transform: scale(1.04);
+}
