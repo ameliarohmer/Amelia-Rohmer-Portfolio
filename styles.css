@@ -1032,4 +1032,21 @@ button:focus-visible {
     }
 
 }
+/* DOCUMENTARY VIDEO */
+
+.documentary-art {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    border-radius: 5px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.documentary-art video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
 
