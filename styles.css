@@ -888,3 +888,148 @@ button:focus-visible {
 .project-card:hover .goalify-art img {
     transform: scale(1.04);
 }
+
+/* ========================================
+   UPDATED PORTFOLIO PROJECT GRID
+   ======================================== */
+
+
+/* PROJECT CATEGORIES */
+
+.project-category {
+    margin-top: 45px;
+}
+
+.project-category + .project-category {
+    margin-top: 65px;
+}
+
+.category-title {
+    font-family: var(--heading-font);
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--dark-red);
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+}
+
+.category-description {
+    font-size: 15px;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+
+/* TWO-COLUMN PROJECT GRID */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+
+/* PROJECT CARDS */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(120, 15, 32, 0.08);
+}
+
+.project-card h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* PROJECT COVER IMAGES */
+
+.project-art {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.project-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-art img {
+    transform: scale(1.03);
+}
+
+.goalify-art {
+    background-color: #F0EBFC;
+    padding: 20px;
+}
+
+.art-two {
+    background-color: #EAC9CE;
+    padding: 15px;
+}
+
+
+/* ALIGN PROJECT LINKS */
+
+.project-link {
+    margin-top: auto;
+    color: var(--red);
+    font-size: 14px;
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .category-title {
+        font-size: 25px;
+    }
+
+    .project-category + .project-category {
+        margin-top: 45px;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+
+    .project-card h3 {
+        font-size: 24px;
+    }
+
+}
+
